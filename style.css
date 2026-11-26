@@ -1372,3 +1372,41 @@ strong{
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* WCAG 1.4.3: Placeholder text needs at least 4.5:1 on white. */
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #596B77;
+  opacity: 1;
+}
+
+/* WCAG 1.4.11: Exposed input boundaries need at least 3:1 contrast. */
+.form-field input,
+.form-field textarea {
+  border-color: #596B77;
+}
+
+/* WCAG 1.4.12 (text spacing) and 1.4.10 (reflow):
+   prevent fixed single-line controls/grid children from overflowing
+   at narrow widths or when the user increases text spacing. */
+@media (max-width: 740px) {
+  .hero-grid > *,
+  .about-grid > *,
+  .work-row > *,
+  .case-two > *,
+  .contact-layout > *,
+  .next-row > * {
+    min-width: 0;
+  }
+
+  .btn {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+
+  h1, h2, h3, .eyebrow, .meta-value {
+    overflow-wrap: anywhere;
+  }
+}
