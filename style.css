@@ -1410,3 +1410,8 @@ strong{
     overflow-wrap: anywhere;
   }
 }
+
+/* Improve keyboard focus indicator contrast */
+:focus-visible {
+  outline-color: #008B89;
+}
