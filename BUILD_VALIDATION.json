@@ -1,0 +1,58 @@
+{
+  "about.html": {
+    "title": "About | Christopher Fleming",
+    "images": 3,
+    "local_references_ok": true,
+    "main": true,
+    "skip_link": true
+  },
+  "contact.html": {
+    "title": "Contact | Christopher Fleming",
+    "images": 2,
+    "local_references_ok": true,
+    "main": true,
+    "skip_link": true
+  },
+  "identity.html": {
+    "title": "CF Identity System \u2014 Case Study | Christopher Fleming",
+    "images": 5,
+    "local_references_ok": true,
+    "main": true,
+    "skip_link": true
+  },
+  "index.html": {
+    "title": "Portfolio | Christopher Fleming",
+    "images": 7,
+    "local_references_ok": true,
+    "main": true,
+    "skip_link": true
+  },
+  "luna.html": {
+    "title": "Luna Slice Pizza Co. \u2014 Case Study | Christopher Fleming",
+    "images": 5,
+    "local_references_ok": true,
+    "main": true,
+    "skip_link": true
+  },
+  "path.html": {
+    "title": "Path to Success \u2014 Case Study | Christopher Fleming",
+    "images": 5,
+    "local_references_ok": true,
+    "main": true,
+    "skip_link": true
+  },
+  "scope.html": {
+    "title": "SCOPE \u2014 Case Study | Christopher Fleming",
+    "images": 5,
+    "local_references_ok": true,
+    "main": true,
+    "skip_link": true
+  },
+  "work.html": {
+    "title": "Selected Work | Christopher Fleming",
+    "images": 6,
+    "local_references_ok": true,
+    "main": true,
+    "skip_link": true
+  }
+}
