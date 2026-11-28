@@ -58,7 +58,16 @@
  <div class="eyebrow">SELECTED WORK / 05 · MOTION DESIGN · GIT 411</div>
  <h1>Find the signal <span class="emph">that matters.</span></h1>
  <p class="lede" style="max-width:900px">An eight-second, visual-first motion concept that turns an intermittent signal into a captured event—and transforms its waveform into the Keysight identity.</p>
- <div class="keysight-visual" style="margin-top:35px"><svg class="keysight-scene" viewBox="0 0 1200 640" role="img" aria-labelledby="kv-title kv-desc" xmlns="http://www.w3.org/2000/svg">
+ 
+ <div id="keysight-video-frame" hidden style="margin-top:35px">
+   <video id="keysight-final-video" controls playsinline preload="metadata" poster="assets/keysight_poster.jpg"
+     aria-label="Eight-second Keysight signal-capture motion design animation" aria-describedby="keysight-motion-description"
+     style="width:100%;height:auto;background:#F4F6F8;display:block;border-radius:15px">
+     <source src="assets/keysight_final_v03.mp4" type="video/mp4">
+     Your browser does not support embedded MP4 video.
+   </video>
+ </div>
+ <div id="keysight-schematic" class="keysight-visual" style="margin-top:35px"><svg class="keysight-scene" viewBox="0 0 1200 640" role="img" aria-labelledby="kv-title kv-desc" xmlns="http://www.w3.org/2000/svg">
 <title id="kv-title">Signal-capture animation concept</title><desc id="kv-desc">A circuit board connects by red cable to a bench spectrum instrument. A teal sine wave on its screen contains a brief amber spike with red capture brackets. A red waveform transitions toward the Keysight name.</desc>
 <rect width="1200" height="640" rx="24" fill="#F4F6F8"/>
 <rect x="24" y="25" width="1152" height="590" rx="18" fill="#fff" stroke="#DDE5E8" stroke-width="2"/>
@@ -67,7 +76,13 @@
 <path d="M320 355 H420 L453 397 V480 H520" stroke="#E90029" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <g transform="translate(518 145)"><ellipse cx="320" cy="430" rx="315" ry="20" fill="#DEE4E8"/><rect x="0" y="0" width="608" height="385" rx="15" fill="#C6D1DA" stroke="#748997" stroke-width="5"/><rect x="32" y="31" width="436" height="285" rx="3" fill="#152938"/><g stroke="#2B4856" stroke-width="2"><path d="M65 31 V316 M135 31 V316 M205 31 V316 M275 31 V316 M345 31 V316 M415 31 V316"/><path d="M32 80 H468 M32 136 H468 M32 192 H468 M32 248 H468"/></g><path d="M43 174 C78 95 117 95 147 174 S220 252 256 174 S330 97 363 174 S420 249 460 170" fill="none" stroke="#7CC9C6" stroke-width="7" stroke-linecap="round"/><path d="M220 174 C246 174 247 140 263 108 L271 40 L281 107 C295 166 298 174 316 174" fill="none" stroke="#E9A033" stroke-width="8" stroke-linejoin="round"/><path d="M244 43 H230 V70 M295 43 H309 V70 M230 226 V249 H244 M309 226 V249 H295" fill="none" stroke="#E90029" stroke-width="5"/><g fill="#536D7B"><rect x="484" y="49" width="92" height="13"/><rect x="484" y="75" width="92" height="13"/><rect x="484" y="101" width="92" height="13"/></g><g fill="none" stroke="#344D5F" stroke-width="4"><rect x="484" y="148" width="21" height="21"/><rect x="516" y="148" width="21" height="21"/><rect x="548" y="148" width="21" height="21"/><rect x="484" y="181" width="21" height="21"/><rect x="516" y="181" width="21" height="21"/><rect x="548" y="181" width="21" height="21"/></g><circle cx="531" cy="267" r="27" fill="#D9E3E9" stroke="#344D5F" stroke-width="7"/><g fill="#344D5F"><circle cx="72" cy="347" r="9"/><circle cx="173" cy="347" r="9"/><circle cx="274" cy="347" r="9"/><circle cx="375" cy="347" r="9"/></g><rect x="34" y="385" width="80" height="17" fill="#253845"/><rect x="498" y="385" width="80" height="17" fill="#253845"/></g>
 <text x="69" y="589" fill="#62737C" font-size="17" font-family="Arial,sans-serif">Storyboarding concept illustration · not a frame of the final render</text></svg></div>
- <p class="source-note" style="margin-top:12px">Educational motion-design concept featuring Keysight Technologies; not commissioned by or affiliated with the company. Illustration adapted from the original GIT 411 storyboard.</p>
+ <p id="keysight-motion-description" class="source-note" style="margin-top:16px;line-height:1.7">
+   <strong>Visual description:</strong> A circuit board connects by a red cable to an instrument displaying a teal sine wave.
+   An amber spike appears between red capture brackets, then the camera pushes into the display.
+   The line turns red, transforms into the Keysight waveform symbol, and resolves to the full logo before fading out.
+   This eight-second film has no spoken narration or meaningful audio. Playback starts only when you press Play.
+ </p>
+ <p class="source-note" style="margin-top:12px">Educational motion-design concept featuring Keysight Technologies; not commissioned by or affiliated with the company. The illustration remains available as a fallback until the final MP4 media file is published.</p>
  <div class="case-metadata">
   <div><span class="meta-label">PROJECT</span><strong class="meta-value">Keysight signal capture</strong></div>
   <div><span class="meta-label">ROLE</span><strong class="meta-value">Motion concept · Storyboard · Animation</strong></div>
@@ -93,9 +108,13 @@
  <div class="keysight-phase"><strong>02.25–05.40 s</strong><h3>Inspect & transform</h3><p>Push toward the display as the trace becomes red and morphs into the mark.</p></div>
  <div class="keysight-phase"><strong>05.40–08.00 s</strong><h3>Resolve</h3><p>Reveal the Keysight name, hold the mark and fade to the background.</p></div>
  </div>
+ <div id="keysight-frame-gallery" class="gallery-grid" hidden style="margin-top:26px">
+ <figure class="gallery-image"><img src="assets/keysight_captured_event.jpg" alt="Final animation frame: amber waveform anomaly held between red capture brackets on the instrument display" loading="lazy"><figcaption>Final animation frame / Capture: the amber glitch stays visible.</figcaption></figure>
+ <figure class="gallery-image"><img src="assets/keysight_trace_morph.jpg" alt="Final animation frame: the red trace has left the instrument and begun transforming into the Keysight symbol" loading="lazy"><figcaption>Final animation frame / Transformation: red trace morphing toward the symbol.</figcaption></figure>
+</div>
  <div class="keysight-note" style="margin-top:30px"><strong>Process artifacts:</strong> The GIT 411 Milestone 4 storyboard documents nine timed visual panels, including the revised flash, cable emphasis, spike capture, close-up and logo transition. The site artwork above is a schematic reconstruction from that storyboard, not a final video still.</div>
 </div></section>
-<section class="case-section section-light"><div class="container"><div class="outcome-panel"><div><div class="eyebrow">04 / OUTCOME</div><h2>From uncertainty to recognition.</h2><h3 style="color:var(--teal-dark);margin-bottom:8px">An eight-second narrative structure</h3><p class="small">Storyboard · timed motion reference · iterative vector assets</p></div><div><p>The working concept communicates an engineering story through visual progression: establish a recurring signal, draw attention to a deviation, retain that evidence and carry its shape into the brand. Refinements focused on capture readability, pacing, shadow contrast, cable visibility and a more integrated morph.</p><p class="small"><strong>Verification boundary:</strong> The available MP4 is a timing reference. A separately rendered and reviewed final After Effects export has not been verified here. No viewer-study metrics or commercial outcomes are claimed.</p></div></div></div></section>
+<section class="case-section section-light"><div class="container"><div class="outcome-panel"><div><div class="eyebrow">04 / OUTCOME</div><h2>From uncertainty to recognition.</h2><h3 style="color:var(--teal-dark);margin-bottom:8px">An eight-second narrative structure</h3><p class="small">Storyboard · timed motion reference · iterative vector assets</p></div><div><p>The working concept communicates an engineering story through visual progression: establish a recurring signal, draw attention to a deviation, retain that evidence and carry its shape into the brand. Refinements focused on capture readability, pacing, shadow contrast, cable visibility and a more integrated morph.</p><p class="small"><strong>Verification boundary:</strong> The final supplied MP4 was inspected: eight seconds, 1920 × 1080, 30 fps, H.264, with effectively silent audio. No external viewer-study metrics or commercial outcomes are claimed.</p></div></div></div></section>
 <div class="container"><div class="next-row"><div><span>NEXT CASE STUDY</span><h3>SCOPE</h3></div><a class="btn secondary" href="scope.html">Continue exploring <span class="arrow" aria-hidden="true">↗</span></a></div></div>
 </main>
     <footer class="footer">
@@ -122,5 +141,32 @@
       </div>
     </footer>
     <script src="site.js"></script>
-  </body>
+  <script>
+(function(){
+  const video=document.getElementById('keysight-final-video');
+  const frame=document.getElementById('keysight-video-frame');
+  const fallback=document.getElementById('keysight-schematic');
+  const gallery=document.getElementById('keysight-frame-gallery');
+  if(video && frame && fallback){
+    function showVideo(){frame.hidden=false;fallback.hidden=true;}
+    function showFallback(){frame.hidden=true;fallback.hidden=false;}
+    video.addEventListener('loadedmetadata',showVideo);
+    video.addEventListener('error',showFallback);
+    const source=video.querySelector('source');
+    if(source)source.addEventListener('error',showFallback);
+    video.load();
+  }
+  if(gallery){
+    const imgs=Array.from(gallery.querySelectorAll('img'));
+    let loaded=0;
+    for(const img of imgs){
+      img.addEventListener('load',()=>{loaded++;if(loaded===imgs.length)gallery.hidden=false;});
+      img.addEventListener('error',()=>{gallery.hidden=true;});
+      // gallery images are below the fold; do not rely on lazy-load to reveal the container
+      img.loading='eager';
+    }
+  }
+})();
+</script>
+</body>
 </html>
